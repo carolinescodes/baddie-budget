@@ -1,7 +1,24 @@
 {
-  "name": "personal-finance-app",
+  "name": "baddie-budget",
   "version": "1.0.0",
+  "description": "A stylish personal finance app designed for young women who want to manage their money like the baddies they are!",
   "main": "index.js",
+  "author": "Caroline McMahon <carolinebmcmahon072704@gmail.com>",
+  "license": "MIT",
+  "keywords": [
+    "react-native",
+    "expo",
+    "finance",
+    "budget",
+    "mobile-app",
+    "personal-finance",
+    "ios",
+    "baddie"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/baddie-budget.git"
+  },
   "scripts": {
     "start": "expo start",
     "android": "expo start --android",
@@ -12,7 +29,11 @@
     "expo": "~53.0.20",
     "expo-status-bar": "~2.2.3",
     "react": "19.0.0",
-    "react-native": "0.79.5"
+    "react-native": "0.79.5",
+    "react-dom": "19.0.0",
+    "react-native-web": "^0.20.0",
+    "@expo/metro-runtime": "~5.0.4",
+    "@react-native-async-storage/async-storage": "2.1.2"
   },
   "devDependencies": {
     "@babel/core": "^7.20.0"

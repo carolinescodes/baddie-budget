@@ -8,6 +8,7 @@ node_modules/
 dist/
 web-build/
 expo-env.d.ts
+.expo-shared/
 
 # Native
 .kotlin/
@@ -35,3 +36,19 @@ yarn-error.*
 
 # typescript
 *.tsbuildinfo
+
+# VS Code
+.vscode/
+
+# Temporary icon creation scripts
+create_icon.py
+create_better_icon.py
+create_crown_icon.py
+
+# Build artifacts
+*.apk
+*.ipa
+*.aab
+
+# Logs
+*.log
